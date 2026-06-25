@@ -1,116 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
-  <title id="title">Lost In The Woods Unity gameplay architecture</title>
-  <desc id="desc">Architecture diagram showing scene flow, player systems, UI, enemies, hazards, pickups, dialogue, camera, and audio systems.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" role="img" aria-labelledby="title desc">
+  <title id="title">Lost In The Woods gameplay architecture</title>
+  <desc id="desc">A clean architecture diagram for the Lost In The Woods Unity 2D game, showing scene flow, player systems, UI, checkpoints, enemies, traps, pickups, dialogue, camera, and audio.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155" />
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569" />
     </marker>
     <style>
-      .bg { fill: #f8fafc; }
+      .page { fill: #f6f8fb; }
+      .section { fill: #ffffff; stroke: #d6dee8; stroke-width: 1.4; }
+      .card { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; }
+      .card-muted { fill: #f9fafb; stroke: #cbd5e1; stroke-width: 1.2; }
+      .card-player { fill: #f8fbff; stroke: #64748b; stroke-width: 1.5; }
+      .scene { fill: #ffffff; stroke: #64748b; stroke-width: 1.3; }
+      .bus { fill: #eef2f7; stroke: #94a3b8; stroke-width: 1.2; }
+      .accent-blue { fill: #2563eb; }
+      .accent-red { fill: #991b1b; }
+      .accent-amber { fill: #92400e; }
+      .accent-green { fill: #166534; }
+      .accent-slate { fill: #334155; }
       .title { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; }
       .subtitle { fill: #475569; font-family: Arial, Helvetica, sans-serif; font-size: 15px; }
-      .section { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; rx: 14; }
       .section-title { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
-      .box { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.2; rx: 10; }
-      .box-strong { fill: #ecfdf5; stroke: #15803d; stroke-width: 1.6; rx: 12; }
-      .box-blue { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.3; rx: 10; }
-      .box-amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; rx: 10; }
-      .box-red { fill: #fef2f2; stroke: #dc2626; stroke-width: 1.3; rx: 10; }
-      .box-purple { fill: #f5f3ff; stroke: #7c3aed; stroke-width: 1.3; rx: 10; }
-      .label { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; }
+      .label { fill: #111827; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; }
       .text { fill: #334155; font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; }
       .small { fill: #475569; font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; }
-      .line { stroke: #334155; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
-      .soft-line { stroke: #64748b; stroke-width: 1.2; fill: none; marker-end: url(#arrow); }
+      .line { stroke: #475569; stroke-width: 1.45; fill: none; marker-end: url(#arrow); }
+      .soft-line { stroke: #64748b; stroke-width: 1.15; fill: none; marker-end: url(#arrow); }
     </style>
   </defs>
 
-  <rect class="bg" x="0" y="0" width="1200" height="820" />
-  <text class="title" x="60" y="58">Lost In The Woods - Gameplay Architecture</text>
-  <text class="subtitle" x="60" y="85">Unity 2D systems map for scene flow, player control, world interactions, UI, audio, and progression.</text>
+  <rect class="page" x="0" y="0" width="1400" height="920" />
 
-  <rect class="section" x="60" y="120" width="1080" height="118" />
-  <text class="section-title" x="84" y="153">Scene Flow</text>
-  <rect class="box-blue" x="84" y="172" width="170" height="42" />
-  <text class="label" x="122" y="198">Main Menu</text>
-  <rect class="box-blue" x="316" y="172" width="170" height="42" />
-  <text class="label" x="357" y="198">SampleScene</text>
-  <rect class="box-blue" x="548" y="172" width="170" height="42" />
-  <text class="label" x="602" y="198">Level 3</text>
-  <rect class="box-blue" x="780" y="172" width="170" height="42" />
-  <text class="label" x="834" y="198">Level 4</text>
-  <rect class="box-blue" x="1012" y="172" width="96" height="42" />
-  <text class="label" x="1037" y="198">Grim</text>
-  <line class="line" x1="254" y1="193" x2="308" y2="193" />
-  <line class="line" x1="486" y1="193" x2="540" y2="193" />
-  <line class="line" x1="718" y1="193" x2="772" y2="193" />
-  <line class="line" x1="950" y1="193" x2="1004" y2="193" />
+  <text class="title" x="70" y="62">Lost In The Woods - Gameplay Architecture</text>
+  <text class="subtitle" x="70" y="88">Unity 2D systems map for scene flow, player control, world interactions, UI, audio, and progression.</text>
 
-  <rect class="section" x="60" y="275" width="270" height="210" />
-  <text class="section-title" x="84" y="308">Input And Camera</text>
-  <rect class="box" x="84" y="330" width="222" height="52" />
-  <text class="label" x="106" y="352">Keyboard Input</text>
-  <text class="text" x="106" y="370">Move, jump, climb, shoot, pause</text>
-  <rect class="box" x="84" y="405" width="222" height="52" />
-  <text class="label" x="106" y="427">Camera Helpers</text>
-  <text class="text" x="106" y="445">Follow bounds and optional zoom</text>
+  <rect class="section" x="70" y="122" width="1260" height="120" rx="14" />
+  <text class="section-title" x="96" y="156">Scene Flow</text>
 
-  <rect class="section" x="382" y="275" width="436" height="210" />
-  <text class="section-title" x="406" y="308">Player Core</text>
-  <rect class="box-strong" x="432" y="330" width="336" height="118" />
-  <text class="label" x="472" y="356">Scott Player Object</text>
-  <text class="text" x="472" y="380">PlayerController: movement, jump, climb, shooting</text>
-  <text class="text" x="472" y="402">PlayerStats: health, lives, immunity, respawn</text>
-  <text class="text" x="472" y="424">HealthBar: visible player health state</text>
+  <rect class="scene" x="110" y="178" width="180" height="44" rx="8" />
+  <text class="label" x="200" y="205" text-anchor="middle">Main Menu</text>
 
-  <rect class="section" x="870" y="275" width="270" height="210" />
-  <text class="section-title" x="894" y="308">Game Systems</text>
-  <rect class="box" x="894" y="330" width="222" height="40" />
-  <text class="label" x="932" y="355">UIManager</text>
-  <rect class="box" x="894" y="382" width="222" height="40" />
-  <text class="label" x="923" y="407">levelmanager</text>
-  <rect class="box" x="894" y="434" width="222" height="40" />
-  <text class="label" x="914" y="459">SceneController</text>
+  <rect class="scene" x="355" y="178" width="180" height="44" rx="8" />
+  <text class="label" x="445" y="205" text-anchor="middle">SampleScene</text>
 
-  <line class="line" x1="306" y1="356" x2="424" y2="370" />
-  <line class="soft-line" x1="306" y1="431" x2="424" y2="414" />
-  <line class="line" x1="768" y1="366" x2="886" y2="350" />
-  <line class="line" x1="768" y1="405" x2="886" y2="402" />
-  <line class="line" x1="768" y1="430" x2="886" y2="454" />
+  <rect class="scene" x="600" y="178" width="180" height="44" rx="8" />
+  <text class="label" x="690" y="205" text-anchor="middle">Level 3</text>
 
-  <rect class="section" x="60" y="530" width="1080" height="230" />
-  <text class="section-title" x="84" y="563">World Interaction Layer</text>
+  <rect class="scene" x="845" y="178" width="180" height="44" rx="8" />
+  <text class="label" x="935" y="205" text-anchor="middle">Level 4</text>
 
-  <rect class="box-red" x="84" y="590" width="220" height="112" />
-  <text class="label" x="108" y="616">Enemies And Boss</text>
-  <text class="text" x="108" y="640">WalkingEnemy patrols and contacts</text>
-  <text class="text" x="108" y="662">Villain detects, chases, attacks</text>
-  <text class="text" x="108" y="684">GrimBoss tracks and fires projectiles</text>
+  <rect class="scene" x="1090" y="178" width="180" height="44" rx="8" />
+  <text class="label" x="1180" y="205" text-anchor="middle">Grim Boss</text>
 
-  <rect class="box-amber" x="344" y="590" width="220" height="112" />
-  <text class="label" x="368" y="616">Traps And Hazards</text>
-  <text class="text" x="368" y="640">Firetrap warning and active damage</text>
-  <text class="text" x="368" y="662">ArrowTrap pooled projectiles</text>
-  <text class="text" x="368" y="684">Spikes, walls, invisible boundaries</text>
+  <line class="line" x1="290" y1="200" x2="347" y2="200" />
+  <line class="line" x1="535" y1="200" x2="592" y2="200" />
+  <line class="line" x1="780" y1="200" x2="837" y2="200" />
+  <line class="line" x1="1025" y1="200" x2="1082" y2="200" />
 
-  <rect class="box-purple" x="604" y="590" width="220" height="112" />
-  <text class="label" x="628" y="616">Pickups And Progress</text>
-  <text class="text" x="628" y="640">PowerUpCrystal boosts movement</text>
-  <text class="text" x="628" y="662">Medkit restores health</text>
-  <text class="text" x="628" y="684">CheckpointFlag records respawn point</text>
+  <rect class="section" x="70" y="282" width="360" height="238" rx="14" />
+  <text class="section-title" x="96" y="316">Input And Camera</text>
 
-  <rect class="box-blue" x="864" y="590" width="220" height="112" />
-  <text class="label" x="888" y="616">Dialogue And Audio</text>
-  <text class="text" x="888" y="640">Dialogue canvas with speaker portraits</text>
-  <text class="text" x="888" y="662">EmmaFollow companion positioning</text>
-  <text class="text" x="888" y="684">AudioManager music and one-shot SFX</text>
+  <rect class="card-muted" x="100" y="342" width="300" height="76" rx="8" />
+  <text class="label" x="124" y="367">Keyboard Input</text>
+  <text class="text" x="124" y="389">Move, jump, climb</text>
+  <text class="text" x="124" y="407">Shoot, pause, interact</text>
 
-  <path class="line" d="M 520 448 C 430 500, 290 520, 194 590" />
-  <path class="line" d="M 560 448 C 510 505, 462 520, 454 590" />
-  <path class="line" d="M 640 448 C 690 505, 712 520, 714 590" />
-  <path class="line" d="M 700 448 C 825 500, 930 520, 974 590" />
-  <path class="soft-line" d="M 1005 422 C 970 500, 795 545, 714 590" />
-  <path class="soft-line" d="M 1005 474 C 1010 514, 1030 552, 974 590" />
+  <rect class="card-muted" x="100" y="430" width="300" height="76" rx="8" />
+  <text class="label" x="124" y="455">Camera Helpers</text>
+  <text class="text" x="124" y="477">Bounded camera follow</text>
+  <text class="text" x="124" y="495">Optional zoom input</text>
 
-  <text class="small" x="84" y="735">Primary data paths use Unity collisions, triggers, tags, serialized references, Inspector tuning, and SceneManager loading.</text>
+  <rect class="section" x="475" y="282" width="450" height="238" rx="14" />
+  <text class="section-title" x="501" y="316">Player Runtime</text>
+
+  <rect class="card-player" x="515" y="342" width="370" height="138" rx="10" />
+  <rect class="accent-slate" x="515" y="342" width="6" height="138" rx="3" />
+  <text class="label" x="545" y="366">Scott Player Object</text>
+  <text class="text" x="545" y="390">PlayerController</text>
+  <text class="small" x="545" y="408">Movement, jump, climb, shooting</text>
+  <text class="text" x="545" y="432">PlayerStats</text>
+  <text class="small" x="545" y="450">Health, lives, respawn, immunity</text>
+  <text class="text" x="545" y="474">HealthBar</text>
+  <text class="small" x="618" y="474">Visible player health state</text>
+
+  <rect class="section" x="970" y="282" width="360" height="238" rx="14" />
+  <text class="section-title" x="996" y="316">Game Systems</text>
+
+  <rect class="card-muted" x="1000" y="342" width="300" height="46" rx="8" />
+  <text class="label" x="1024" y="371">UIManager</text>
+  <text class="small" x="1120" y="371">Pause, restart, game over</text>
+
+  <rect class="card-muted" x="1000" y="407" width="300" height="46" rx="8" />
+  <text class="label" x="1024" y="436">levelmanager</text>
+  <text class="small" x="1138" y="436">Checkpoint respawn</text>
+
+  <rect class="card-muted" x="1000" y="472" width="300" height="46" rx="8" />
+  <text class="label" x="1024" y="501">SceneController</text>
+  <text class="small" x="1150" y="501">Scene loading</text>
+
+  <line class="line" x1="400" y1="374" x2="507" y2="382" />
+  <line class="soft-line" x1="400" y1="462" x2="507" y2="446" />
+  <line class="line" x1="885" y1="382" x2="992" y2="365" />
+  <line class="line" x1="885" y1="424" x2="992" y2="430" />
+  <line class="line" x1="885" y1="462" x2="992" y2="495" />
+
+  <rect class="bus" x="475" y="538" width="450" height="58" rx="9" />
+  <text class="label" x="700" y="563" text-anchor="middle">Unity Events And References</text>
+  <text class="small" x="700" y="584" text-anchor="middle">Collisions, triggers, tags, Inspector fields, SceneManager</text>
+
+  <line class="line" x1="700" y1="480" x2="700" y2="530" />
+  <line class="soft-line" x1="1150" y1="518" x2="925" y2="568" />
+
+  <rect class="section" x="70" y="626" width="1260" height="242" rx="14" />
+  <text class="section-title" x="96" y="660">World Interaction Layer</text>
+
+  <rect class="card" x="100" y="692" width="285" height="128" rx="10" />
+  <rect class="accent-red" x="100" y="692" width="6" height="128" rx="3" />
+  <text class="label" x="126" y="719">Enemies And Boss</text>
+  <text class="text" x="126" y="744">WalkingEnemy: patrol contact</text>
+  <text class="text" x="126" y="766">Villain: detect, chase, attack</text>
+  <text class="text" x="126" y="788">GrimBoss: track and fire</text>
+
+  <rect class="card" x="415" y="692" width="285" height="128" rx="10" />
+  <rect class="accent-amber" x="415" y="692" width="6" height="128" rx="3" />
+  <text class="label" x="441" y="719">Traps And Hazards</text>
+  <text class="text" x="441" y="744">Firetrap: warning, damage</text>
+  <text class="text" x="441" y="766">ArrowTrap: pooled arrows</text>
+  <text class="text" x="441" y="788">Spikes, walls, boundaries</text>
+
+  <rect class="card" x="730" y="692" width="285" height="128" rx="10" />
+  <rect class="accent-green" x="730" y="692" width="6" height="128" rx="3" />
+  <text class="label" x="756" y="719">Pickups And Progress</text>
+  <text class="text" x="756" y="744">Crystal: speed and jump boost</text>
+  <text class="text" x="756" y="766">Medkit: conditional healing</text>
+  <text class="text" x="756" y="788">CheckpointFlag: respawn point</text>
+
+  <rect class="card" x="1045" y="692" width="255" height="128" rx="10" />
+  <rect class="accent-blue" x="1045" y="692" width="6" height="128" rx="3" />
+  <text class="label" x="1071" y="719">Dialogue And Audio</text>
+  <text class="text" x="1071" y="744">Dialogue: speaker UI</text>
+  <text class="text" x="1071" y="766">EmmaFollow: companion</text>
+  <text class="text" x="1071" y="788">AudioManager: music, SFX</text>
+
+  <path class="line" d="M 610 590 C 510 620, 330 650, 242 686" />
+  <path class="line" d="M 670 590 C 640 622, 574 650, 558 686" />
+  <path class="line" d="M 730 590 C 760 622, 842 650, 872 686" />
+  <path class="line" d="M 790 590 C 915 620, 1086 650, 1172 686" />
+
+  <text class="small" x="100" y="846">Diagram scope: runtime gameplay relationships in the portfolio repository, based on the Unity scripts and enabled scene flow.</text>
 </svg>
