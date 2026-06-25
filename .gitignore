@@ -1,0 +1,48 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Unity generated files
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+
+# Build outputs and archives
+*.apk
+*.aab
+*.unitypackage
+*.zip
+*.rar
+*.7z
+*.exe
+
+# Local reports and documents
+*.pdf
+*.docx
+*.pptx
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Crash and profiler output
+*.stackdump
+*.traceevents

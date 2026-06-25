@@ -1,0 +1,8043 @@
+fileFormatVersion: 2
+guid: 680db7b5675be754eab304451f94ddd3
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ScottSprite_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2880
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f21fdaffed613b4e8f1938b2acf452e
+      internalID: 42718960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_1
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2880
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74f6766f4a56c474cb510934b11550fe
+      internalID: 1281717208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2880
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e62ee5daff09b843b74b178ba054dcd
+      internalID: 1428374982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 2880
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c47980c500f63419fc0d96c37fef3e
+      internalID: 527629639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 2880
+        width: 54
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6481195123553b943bbe73c0ec9f6a7c
+      internalID: -240940675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2880
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c84930fe27dc541a5b8f5825a0d15c
+      internalID: 1392956309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_6
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 2880
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5708c6f8ba3d546bdcffd1df2a6514
+      internalID: 826925928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_7
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 2896
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c810ecb00fa1f49b781472f6703ab6
+      internalID: 802217970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2817
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b84cc77394cde247b5af7eaca1711ee
+      internalID: 1622787508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_9
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2817
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b376770fdb6a06c41a60fb9cef0140f9
+      internalID: 1953169473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_10
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2817
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6797a0ce98deb564c98285409ceecf99
+      internalID: 430147426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_11
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 2817
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa02ad120aac690458c347d3766c8048
+      internalID: -1261526796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_12
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2817
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf1624b82aa5961478dbdf9edeec194a
+      internalID: 770005259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_13
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2817
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4870a09b8263ef140bb262f8641e2445
+      internalID: -894742806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_14
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 2817
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03b7f8b5ff41e6c4183dcba6c7b6a71b
+      internalID: 1164135462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_15
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2752
+        width: 33
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48183686}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efa2402155197184395254d436cfc62b
+      internalID: 330382423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2752
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4a201ff2174c74092910cb624251b9
+      internalID: 693379845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_17
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2752
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acfe5402f9111ed469c1b1d941074dec
+      internalID: -1303248905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_18
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 2752
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99b40c75efca97641a6aaceaa0116700
+      internalID: -549589556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_19
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 2752
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d26b144077ba674c943fb36ab4a666d
+      internalID: 1916034424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_20
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 2752
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5861367ddd6aba4780e7b97297b1e81
+      internalID: 1084084453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_21
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 2752
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03bbe80f0f8ea15499951e8ea6abc444
+      internalID: 398389935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_22
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2689
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eca7dba18ca2634aa85fc0a6e966f13
+      internalID: -765741671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2689
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3991ba6b80792f644a68207a863a8147
+      internalID: 567739907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_24
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2689
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c1e5d4ad591604d9405141e7f05956
+      internalID: 1844035914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_25
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2689
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35d0d4e239ce265458ab47bafebf391d
+      internalID: 1994386546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_26
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2689
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d4e1ba22cc3c345920270dccce314b
+      internalID: 381300546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_27
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 2689
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 684c4dcfdb38cfb42b0840ba78967f01
+      internalID: -163429210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_28
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2689
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63bb61d800f84346b911531b7cd8a7d
+      internalID: -1745377838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_29
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2624
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ad263a2f7a183459430ff3dabf9a2a
+      internalID: -1115034182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_30
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2623
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b977c2d6a4d04747a05911620a79018
+      internalID: 490856606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_31
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2623
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db0c6f1ac0bffe4887d45d9d0b4ecb4
+      internalID: -1519059866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_32
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 2623
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec5d3537ab96b204985344f1e6788f79
+      internalID: 1138166079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_33
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2623
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a86a85c9c78e2449bc7e9353c560020
+      internalID: 24787082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_34
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2623
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a48e39ef56a61d48838ae38f156ce63
+      internalID: 789761757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_35
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2623
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98477243f5af664285968d8ba732359
+      internalID: 1707551117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_36
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 2623
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed8f69469dfdcc649aad925a96d67a7a
+      internalID: 1606249883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_37
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2561
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f851313758839bc4380bcb91f715934e
+      internalID: -464906410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2561
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11ee22ee1e8bd54d8fb436e1e6733ab
+      internalID: 1376017914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_39
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2561
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e13c5273580ee8648a581f404b40bbe1
+      internalID: 1051739127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_40
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 2561
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 741725d3f0116694ab1647bdc85afe4e
+      internalID: -769658070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 2561
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f96431bd0d441ae4fafb6ecbe96567da
+      internalID: 1839427894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_42
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2561
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7012a8a5c81824e976194a16a71b05
+      internalID: -80288551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_43
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 2561
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f909b99ac0e2b3c48bbf3a74778958ae
+      internalID: -1826137128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_44
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2561
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d1a7ce9725611b4e90a4450bc7a5f42
+      internalID: 1564988063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_45
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2496
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71967f1b2faa32845a0581b576efc5b3
+      internalID: 402092615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_46
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2498
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852152157282efa4d845611dc9561e43
+      internalID: 443609306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_47
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2498
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2c5469308621c47a744c21e18ca7e4
+      internalID: 79896776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_48
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2498
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9dc76764f4ffb84ea7861a3265ece8d
+      internalID: 256003769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_49
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 2498
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d899ef87488399d4a86e033c332d6755
+      internalID: 960137172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_50
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 2498
+        width: 26
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af2aa8b4f62195c4785810656109daab
+      internalID: 1752366128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_51
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 2498
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b87bae0986d6949b5934a4d9fb3ae2
+      internalID: -301675668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_52
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2498
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200f014157a142649aed8a3793691825
+      internalID: 1801387835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_53
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2432
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5279f8a46a472ee48b27a0c964b496b4
+      internalID: -846495999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_54
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2432
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ecea7ef25f32a4ebc2d0a5ad11cd70
+      internalID: 1756232703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_55
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2432
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81fa3493384018d42ae731ff2cc3aba9
+      internalID: 1608272891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_56
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2432
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4112e0215ec3931439668477e8cfb550
+      internalID: -1167336984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_57
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 2432
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0837e839f7b846e43acef933baa2cc9d
+      internalID: 386066747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_58
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 2432
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b23da3d98805a48bf9b01d292c0429
+      internalID: 429671586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_59
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 2432
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9360cd6ef57765d459f7762f8b542b91
+      internalID: 494457091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_60
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 2432
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2fcbd8efcad6e4a8e23049d2ef82a9
+      internalID: 1426544162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_61
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2370
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724085bb46cfce149af51cecabe351d9
+      internalID: -508712504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_62
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2370
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4dd11419d701444aa820ac2a4729acb
+      internalID: 236992827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_63
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 2368
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5805c9853c25f954ba42537f66663aef
+      internalID: -1460928869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_64
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2367
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2e77ad6cbd760c41a8d9862f0d49750
+      internalID: 1731577122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_65
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 2368
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 739fe23dffe714b49a38cc5421b10d4e
+      internalID: 1869027771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_66
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2370
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ddaf0979a5cd08448826ee8beced468
+      internalID: 1221543303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_67
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2368
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d658fa92f6c02f4fb1087a152a46a56
+      internalID: 1762836904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_68
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2367
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce0cb646f54a2924fb52bb496e104100
+      internalID: -2050686978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_69
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2368
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab776d1a3d1a53347966bf3fd9292dcb
+      internalID: -1535590289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_70
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2304
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd8c29f4bb34a0542b7c8da79c6b39d2
+      internalID: -1083838836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_71
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2304
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f429bb215dcaf54ea75ef90971fdf04
+      internalID: -787956246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_72
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2305
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b49a067f056e674980091ab678e30a7
+      internalID: 228556693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_73
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 2305
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c0e163d5881c2478b75236d808b763
+      internalID: -1474839952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_74
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 2304
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f02adf2f73684a4695584cd95c2e46e
+      internalID: 2118574303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_75
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 2304
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba62b662c4a2dcc4a8ef4cf8fd1008c4
+      internalID: 1525207542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_76
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 2304
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62f8f11c7c13ad45a305ddf26937539
+      internalID: -1876209031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_77
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 2304
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f50202dc4a08304988953c8ebe6b81f
+      internalID: 1308916506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_78
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 2304
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 402bf22a446bfa84d8d9247fb2579c58
+      internalID: 1063344562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_79
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2240
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d302c60320373343b9225058e9fcf5e
+      internalID: -1695783724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_80
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2240
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7da6ad6f6e5a23e4281543b3e94ed82a
+      internalID: -1657237711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_81
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 2239
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dff709a95b966844b9d8e60f05e531f
+      internalID: 403935439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_82
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2239
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ae92e9681d060408e9a428642be77c
+      internalID: 308844545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_83
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 2239
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d60c981bc99aa498fb4f7805231d91
+      internalID: -2047498098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_84
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2240
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7070562209b7b24aac05ff020fcbc86
+      internalID: 1006292629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_85
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 2239
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b54e0f135215ee4fba0ddceea352c7f
+      internalID: -1642226506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_86
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 2239
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1798ec3ae6e26464382ce200c87d7762
+      internalID: 933414696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_87
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2239
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8392a8604cc7bb94dae9f3d2e152f51b
+      internalID: -1398704557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_88
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 2176
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61cbd30ce1aa95e4dbf59a9a2192fd73
+      internalID: -972931829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_89
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2176
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5063b2f00e02440a16c58a018377b4
+      internalID: -419507362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_90
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2177
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4e5293673ed86419b8f47efa7bb56d
+      internalID: -164802252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_91
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2177
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34855a03bf5b4747a78c157ce32a855
+      internalID: 414168274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_92
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2176
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29f4de8fc9e404e4aa3d598c5280be06
+      internalID: -1698778143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_93
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 2176
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224def1409b4c9140afe99231b45b905
+      internalID: -926990293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_94
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 2176
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a80bd61934aa0d44abf57ed3de4fe2a3
+      internalID: -1242554522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_95
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 2176
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566d0d396bed1ca409bc9ec802b57baa
+      internalID: 1713290335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_96
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 2176
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e318f92cf07ca9d488448d4474a9810b
+      internalID: 906270654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_97
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2112
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f1d751c926e8b14d927ba18d05639eb
+      internalID: -1791500193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_98
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2111
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 621c53f16312ca74a97248bcaa5ed5b2
+      internalID: -613215408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_99
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2111
+        width: 29
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 616eb7a8ba09336489f6acfa6baf8b69
+      internalID: 310603811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_100
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 2111
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba939e9937c8d954697a163b92e9b9af
+      internalID: 975250139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_101
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 2111
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8c5aad012c8dfd4190d0f5fbdd298fc
+      internalID: 70271614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_102
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 2111
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef7e2672447c9746a05982ce6b4da57
+      internalID: 1185192007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_103
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2048
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb8984b05b222843b3348b7fb577b4f
+      internalID: 960147934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_104
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 2048
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07781fbf4dcceae4f9d06e11c7bd7d04
+      internalID: 1545513715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_105
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 2048
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c696859878e936498baf278ea4c59f3
+      internalID: 1111631350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_106
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2048
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d2e2c1e9e6b9849b998bc53ef29b11
+      internalID: 841846033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_107
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 2048
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c18ec3951dbc7b041823805bf2e4d2a4
+      internalID: 151363735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_108
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 2048
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec492c234840f248b408f87774025ce
+      internalID: 317573948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_109
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1984
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515bc17f79d4e144ba903a50ab7601b1
+      internalID: 1719158939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_110
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1984
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28de5a3f340cd8645b391f0136b627d8
+      internalID: -346573805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_111
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1984
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 926a3f8dcecd30c40b5bdcb465c71430
+      internalID: 987755975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_112
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1984
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e99cd1d643ddf94aa9b5ee44b0680a0
+      internalID: 1165047273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_113
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1984
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0948343e0c1ec44a089afbe25eb85c
+      internalID: 1033717642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_114
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1984
+        width: 43
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3bb4890fb7c2964390c0292afa42e54
+      internalID: -2056548536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_115
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1920
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b551114475d47240a59187b795b51b4
+      internalID: 528479635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_116
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1920
+        width: 29
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea3bccfbab3e814090496bbba573552
+      internalID: 1706009239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_117
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1920
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f1d405144b0264ea4bdd43fb9d7440
+      internalID: -13228313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_118
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1920
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317dba2665a9b47419a7b6eb5c9b80fc
+      internalID: 1647601481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_119
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1920
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5b0a759d260be48ac010b3dfa93ca2
+      internalID: 1694544697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_120
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1920
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4032215a06d8ce4b920778f54aff646
+      internalID: -1918237801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_121
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1857
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd402ae967f6e2649bbc7a3c81d23707
+      internalID: 591868644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_122
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1854
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ea308e90376dd4ca90ea496566d215
+      internalID: 1818933008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_123
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1854
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a7384c4a96e2b44195db8994176c78b
+      internalID: -133654993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_124
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1854
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3983978fddb82494ebeff959a931a3b8
+      internalID: -1096521866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_125
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1854
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad1cb934e9ac59c4db1c035556724320
+      internalID: 179097544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_126
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1854
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fc69cc12d9a2384fadf625ee952b098
+      internalID: -916948094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_127
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1854
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f3086295a2154443b33e5938f79caa5
+      internalID: 1563822199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_128
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1854
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874b2fb38f6a3b048845a1a10e327b7e
+      internalID: 864534824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_129
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1854
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b24b35299c9a8c6409d3e317644e2890
+      internalID: -990710048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_130
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1854
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c4b5dc026c34bc4d99fd4423c563933
+      internalID: 1296135234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_131
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1854
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c9d21eb056d2fe40950a1d82b413117
+      internalID: -1749748646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_132
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1854
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8394008f5bfd3e64c8dd62208f95303c
+      internalID: -1735497799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_133
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1854
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf7660f7a72d014d8e83182712ac316
+      internalID: 633854102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_134
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1792
+        width: 26
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 636f87f03d3566847923be768c739091
+      internalID: 444270030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_135
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1792
+        width: 28
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 183b55b243da7174a8438de522bc058a
+      internalID: 143514497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_136
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1792
+        width: 35
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7d0562b93739834d8fc751e21fb9aa8
+      internalID: -696447404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_137
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1792
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a54604da8cc8be34abd0e157d0a92737
+      internalID: -468378875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_138
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1792
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c490fca4587f0ae48821a118a6e18866
+      internalID: -1719522877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_139
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1792
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b0131c0434cf3a4d85c59e1f6643da1
+      internalID: -1319623594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_140
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1792
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0083defd024b89b4185d6dca761c01a0
+      internalID: 682527306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_141
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1792
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0258d018d1cb234aaeba732fb54462d
+      internalID: -1413757932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_142
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1792
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e319e8665a46c42b396d75c158d0d9
+      internalID: -128342861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_143
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1792
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8977eb2b4eab7ca4bbb956382a62615f
+      internalID: 479872521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_144
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 1792
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afe2b4587483f042aae29cba6a396b5
+      internalID: 812383045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_145
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1792
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d8820c7b2a19714ea89bef496166a23
+      internalID: -1471490433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_146
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1792
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b80326ecec0384bab64e2927cbad0f
+      internalID: 161946853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_147
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1729
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc208532a1007734a8e76d7de60beccb
+      internalID: -1439418025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_148
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1729
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9d5472433091d8489727b14dba4f4c1
+      internalID: -1688315345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_149
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1729
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359bfe59486f27a4a87ab2be8297a158
+      internalID: -1916102319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_150
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1729
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b1e63c0b4f94044d85cde4f10858a52
+      internalID: 1570560983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_151
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1729
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd527cf1b1dd31749b0937a5ad0c92e8
+      internalID: -1569092345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_152
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cab0e890d584cb428ed37bca606fc2d
+      internalID: 638457429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_153
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1729
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da9895a461291044ba19e6642f45ca41
+      internalID: -1249604758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_154
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4192a0e190070418fe8125960fda06
+      internalID: 201160824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_155
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f043a63c653c94f9b2c5b2ced97a00
+      internalID: -2126141807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_156
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b7f84b07686d946bba12bd93378fbf
+      internalID: -1601976757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_157
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d302ab3dcf058b64b93a06a3714ac687
+      internalID: -1937648923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_158
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1c65be8359ae004b95782bb895a5439
+      internalID: 1963040144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_159
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1729
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5d684f5081f9fb4887a2a9b8ed9c7fd
+      internalID: -984032713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_160
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1664
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d3147f2f19017640bc4fe90fc4274b1
+      internalID: 1230958701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_161
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1664
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93deb21c015dbb64cbd34fc27c13ad1e
+      internalID: -1351589842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_162
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1664
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63eaa393faf7e584d9cf1dd24ef0b9d5
+      internalID: -2029727196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_163
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1664
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d4ecd85520b51a4aa6d35458f3a90d7
+      internalID: 1054940154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_164
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1664
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 765541ff1182ca3478c793f5e7208ab4
+      internalID: 1454432799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_165
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1664
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe51891fba2a1445a22c1e05abbf961
+      internalID: 287808109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_166
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1664
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8502b92fbeb4cb9488e1981ceb85ce47
+      internalID: 1669001293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_167
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1664
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f8a78cc505b1b4409b6cb5f89ffdf77
+      internalID: 1639346920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_168
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1664
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d650d02ea4d8b4cb99dab6ef95d7de
+      internalID: 1252237948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_169
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1664
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 960f8372880632347b4e6802a90fc546
+      internalID: -1474448724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_170
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1664
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5015661ab82b94343bf452be1947760b
+      internalID: 1499002540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_171
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1664
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5a6c4d2716eb943808316197573b1f
+      internalID: -251606150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_172
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1664
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d2955862f1f2b4098fb012eff4349f
+      internalID: -895542625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_173
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1601
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb548ea792ed5ef429f4ea808dae574d
+      internalID: -933753787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_174
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1601
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18c49a8b31e86074aaafbd3de4af26d6
+      internalID: 1147542642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_175
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1601
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3e7b530a6e71a447b9ec9faf29195ce
+      internalID: -1007853403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_176
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1601
+        width: 33
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e55f820674afa4380ed9ec5f200755
+      internalID: -704371994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_177
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1601
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d194fe3b26fda034ebbd5d2eb723316d
+      internalID: 1585706902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_178
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1598
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6938553d98969744bcfc76702f7c8d5
+      internalID: -545273925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_179
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1537
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1eddfe62163824eae07c23404217c5
+      internalID: -725416550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_180
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1536
+        width: 28
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81fef0d1bafd8d49900615038c6ba3c
+      internalID: -2136979949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_181
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1540
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd0a90c6e7a52248a40b6380c0ac836
+      internalID: 892376842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_182
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1537
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10250d211908b594b8479687df3b2539
+      internalID: 1213075398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_183
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1536
+        width: 30
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 992547e938b623f468aa9f5aad6940cf
+      internalID: -201476814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_184
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1540
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0e89e2d9de97e4e98be92bd029d83c
+      internalID: 517196255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_185
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1473
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a43f032d42be72489923c08bf3626d4
+      internalID: -201503185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_186
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1473
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3423a37434af6ee40b23d19a27b834c7
+      internalID: 2015797222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_187
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1473
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cda558bdc854343b56abebc0b132d9
+      internalID: -1735220673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_188
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1473
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25c05db05f3ddc643aa93b038e36cffb
+      internalID: 308408152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_189
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1408
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae73025b2828e04087e3c2f3d83dc12
+      internalID: -977873976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_190
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1408
+        width: 25
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da4b9c48fdfa9c4b8eb60e6e04ff08b
+      internalID: 1194832489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_191
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1408
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecef669cf3aa71843bb968a9cf04dd25
+      internalID: -62426574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_192
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1408
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253507b661d1f5645a69b7d3a4ad34df
+      internalID: 493486687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_193
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1345
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168c9dfe69ae2d9419f521767004de10
+      internalID: 323414993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_194
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1345
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3727747cbafbf6b4a8154ba281030d42
+      internalID: 1689110678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_195
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1343
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c71588fcdb16f643922599b389c4d2e
+      internalID: -1027941525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_196
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1343
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc576b4f98a594f4a8b2217ec378ad13
+      internalID: -41337181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_197
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1280
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58b8171d500d1e4189c6b6716049901
+      internalID: -16119298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_198
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1280
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88cf41709016b6140bfc2bc10427bc87
+      internalID: 1124983417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_199
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1280
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39e5fdb3851e7b47817b0ec43a32c87
+      internalID: 1940564091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_200
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1280
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d31960d1edb42cb4ba8986c40c56b597
+      internalID: -1585923280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_201
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1217
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb4e9c60f244fe479b6362edc409ccb
+      internalID: 1949593000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_202
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1217
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d075f72b0d0b74d86380c8f20647c4
+      internalID: 351000762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_203
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1217
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36cd9c0977f96af429d53a2f15872d99
+      internalID: 1134715499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_204
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1224
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d060eb6402e787641b8c367a22ea983b
+      internalID: 1586120790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_205
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1220
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e1e6b094ae2ef4589560448ad1401e
+      internalID: -443537068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_206
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 1152
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 283cf6571b59fb64091fa0e1565b377b
+      internalID: -48316714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_207
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1152
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398be9b5e5546c24394e698b879e6103
+      internalID: 2135776950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_208
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1154
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3927e2c0b91b13c4abd73ffd8e5a722c
+      internalID: -1722323738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_209
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1155
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 096672fa6d30486468c8821588d9ddad
+      internalID: 1081080096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_210
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1152
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3caf98f1c638da409aaa93b740dfb80
+      internalID: 630156770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_211
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1089
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca7c92926e9cc64f95d45b20a16939c
+      internalID: -309265093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_212
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1089
+        width: 33
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97765e5878c5514b9b6963770df3077
+      internalID: 1718570599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_213
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1090
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1886d711ed59a340bc07f343a899226
+      internalID: 1918112684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_214
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1095
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5052a2e4fe273734783db9d5e60e23e3
+      internalID: -1030625677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_215
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1092
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed0ac6b9981b6a42b8f517e0feea2c3
+      internalID: -1229023824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_216
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1024
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 885717daa02a70a40984930331824862
+      internalID: 281098737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_217
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1024
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a80586b43799b7479feae39997a0192
+      internalID: 1494020381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_218
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1026
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77eeca9989f1e5843b569a477b7b1a92
+      internalID: -1010879165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_219
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1027
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21541e33ddc2efb40a02d1a56396d54c
+      internalID: -753343399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_220
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1024
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5931148020c582e4594336e601b66b16
+      internalID: 441282154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_221
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 960
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16afa1404b8fd74591c8e84417cbc8e
+      internalID: 1403524954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_222
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 960
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad92cd1b827c2a4409313b06d0584904
+      internalID: 2046557431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_223
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 970
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff879dc6af193a94985bbbce1f0537e8
+      internalID: -2064603843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_224
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 960
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea53b25cfa1a163448ee8947346534c7
+      internalID: 249890158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_225
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 960
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d7c175deef1afe4faeb51fa89c08b03
+      internalID: 1621238488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_226
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 960
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc7b4ff43f6cf604c86a9b1bea90d022
+      internalID: -1177998067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_227
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 898
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ea5ea8395d903543a7eca73266ad8d5
+      internalID: 1590624246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_228
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 896
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5a0b2345850634da42393a45b0a38a
+      internalID: -1998512776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_229
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 898
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55b91d6bbfcae245ac523a6a42e8d08
+      internalID: -1112059145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_230
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 896
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f99123b6012e324e89b443975accf4f
+      internalID: 665244844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_231
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 896
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d9a63aef75a264bb38609b1b2f77f3
+      internalID: -1192506360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_232
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 896
+        width: 39
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7652137695570246a24a87d9c9f8f99
+      internalID: 928999080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_233
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 832
+        width: 30
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8068a6ac7d21a7b4ba30a9cba7fa895a
+      internalID: 1903496642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_234
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 832
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 957874acf9a81a54fa1e8633cebab43d
+      internalID: -2054071755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_235
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 832
+        width: 29
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2417b3ab80ce3e4bbb1ae92431dee00
+      internalID: -178047005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_236
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 832
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f892eaf5039934087deb9af639ff00
+      internalID: -461772471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_237
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 832
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf074b37f032d3a49a0c52af8341bcde
+      internalID: -1568987570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_238
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 832
+        width: 50
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b5e33385b408d840be91161729f7479
+      internalID: -491432283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_239
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 770
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71630c8c08d83224d868cfe80355906e
+      internalID: -1680909942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_240
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 768
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62fa2244167764441b6b0c26a395eed7
+      internalID: -1899299600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_241
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 770
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a2149073f206f4e8e35a2abc7f9566
+      internalID: 1469042488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_242
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 768
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5888c7cddd983d54a99b72d746a21643
+      internalID: -434928230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_243
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 768
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c0ca7c931478742b25d4c752093d2e
+      internalID: -419272834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_244
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 768
+        width: 39
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e88b71a5c88f04742a451b6b3b0efbb1
+      internalID: -1017533917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_245
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 705
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5c618bf915dc94b98e2d5270b01ef1
+      internalID: -28666898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_246
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 702
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705904123893474459b5647e9ba0c85e
+      internalID: 541474352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_247
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 702
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c98df6970c04f8459b41df6c3c01578
+      internalID: 206531210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_248
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 702
+        width: 28
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69939a66d33bb744a91b1c89aa4f0f54
+      internalID: 1365488531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_249
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 705
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5916f385d75dc34f909435bd7c578d3
+      internalID: 1267404233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_250
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 702
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeacb87b818289e4cb7df87e2373dd70
+      internalID: -986561916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_251
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 702
+        width: 28
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac0fef2f12cd396468945b2efda74086
+      internalID: -1100164526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_252
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 702
+        width: 29
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad460ade36b9a5e46be206f8b543f268
+      internalID: -1291193900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_253
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 640
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b136016640cf6a149abf5c852db8d45b
+      internalID: 556899436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_254
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 639
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afa6a2f65cfa79e46b8a5d0e3c0585bb
+      internalID: 1476155482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_255
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 639
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc7b33d40ed3c449b31a082e13c1ae4
+      internalID: 1556684072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_256
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 643
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f156bac1cbf26b46b9681fcf2f49f26
+      internalID: -1723699307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_257
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 640
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1d781d49047114586837650c6bef0b
+      internalID: -799065851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_258
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 639
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a0cf75819fbc20478b2b6f1bae76e0f
+      internalID: -1361862724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_259
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 639
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e39058a0efea00a4fa5ecb84fdcec3ec
+      internalID: 695083572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_260
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 642
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b442d60b2cb1d47a9c269eb6a7b1c9
+      internalID: -744824695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_261
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 574
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2142c068ec9be8c41973876555f6c9e4
+      internalID: -929707436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_262
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 574
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619c5e176cf30b841b4f5a1e1b46bdbd
+      internalID: -499544188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_263
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 576
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55817f6fda632f439e010032cbd64d0
+      internalID: -525372618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_264
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 579
+        width: 25
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97aa222628a48ef479bc049697bdd209
+      internalID: 539718277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_265
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 574
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3aefb5aa0a5fb74e815c003022af6bb
+      internalID: -18674225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_266
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 574
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0186ef2555d4ec842a51b2e1c32fd34b
+      internalID: 2011629627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_267
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 576
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2baa19f073ab4774bbbb63c56669c605
+      internalID: -1618569252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_268
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 579
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1253325143d293e4791033820467db24
+      internalID: -1099208854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_269
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 512
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86918d7f138223344a9b1dbf9c9804c0
+      internalID: 407101508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_270
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 511
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7712a9295c02164da4cc8fc169e7651
+      internalID: -224995672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_271
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 511
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917abb87674a3eb4e92f70cb38539fec
+      internalID: 1359238262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_272
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 515
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9db4f17c6da008d4c88cb60a281765e3
+      internalID: -922217987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_273
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 512
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fae5b12b454cba0489851898e2192e73
+      internalID: 2002237465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_274
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 511
+        width: 26
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dedb17924c4c3840b4b2ea49482ac08
+      internalID: -301991653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_275
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 511
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef1bfeb7bae6a145bda6a8f11492422
+      internalID: 1288470615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_276
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 514
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2efdb5c5fb74a364eb4f31eaea9cc155
+      internalID: -1344288483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_277
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 448
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f033c9690d0a5b84f8d906550837589f
+      internalID: -895410792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_278
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 448
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68939c176ee105a4f9c7238a74de9aee
+      internalID: 905231212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_279
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 466
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd4185e021192d40952fba24894ccbd
+      internalID: 2091139565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_280
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 448
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156b5d9ec41c2c94281449d93ac8ecc5
+      internalID: 549440816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_281
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 448
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2991919a2abffbf4d825b5a48028d601
+      internalID: 23555561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_282
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 448
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49cb43c4bd7ed8d4a91e4dd67fbe12a1
+      internalID: 1430793282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_283
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 448
+        width: 28
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5899e5bfe3eeab48aa2fc12bd3b13a9
+      internalID: 2015741784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_284
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 448
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9634a20f6587403418ed53c9c1ead118
+      internalID: -1378422414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_285
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 448
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7623d09a5c1bdf54baf8c1f7a1642c09
+      internalID: -788011021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_286
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 448
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086803a3f00c503429418dbe9c3cfabb
+      internalID: 995192148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_287
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 448
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12a4fec0e33cee84aa40202ac468fae2
+      internalID: -737890315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_288
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 448
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9e6507cdbd1edb4d9cee24226c54513
+      internalID: -746299559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_289
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 448
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7032e7a4b8347cc458a9f33563a1a85b
+      internalID: -785274585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_290
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 448
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df51e4b4d8281a84e99d7acb99a753f8
+      internalID: 2016774923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_291
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 385
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a50f1b9d7afb764da43d34beb72b5e6
+      internalID: -2023080289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_292
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 385
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab08ce24f7509f4c9a6ca59430507ed
+      internalID: 466665619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_293
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 385
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ba36b7ac803364fb90c9f9115fe7fb
+      internalID: 845902917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_294
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 385
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a87aa3f2bcb73ed459f3f41fac2da4e7
+      internalID: 544410986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_295
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 385
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03136d5cab85574fa29d5144287b05d
+      internalID: 603678002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_296
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 385
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d873d216139a54a945da5d1d7e255a
+      internalID: -2059208805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_297
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 385
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f4853664838524f80d41f8d94ca47c
+      internalID: 1844743559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_298
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 385
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36d00ed42a7f9446b403815ace247fd
+      internalID: -1134606484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_299
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 385
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91e03eb2e449626469d3b3f9e6e2c6e2
+      internalID: 1946660523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_300
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 385
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d728e569d861d5a42abeb42cbb9f57a9
+      internalID: -691692267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_301
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 385
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0021ab1b30b99b044b35cb75e8c93236
+      internalID: -929260551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_302
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 385
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e68b6eac5318fb41bca43151b91f26e
+      internalID: -694413831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_303
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 385
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7575bf6a938efb34783eb63686dbf3f9
+      internalID: 453289889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_304
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 320
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dba4f72e10d3e540b482510ae770649
+      internalID: 1212546926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_305
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 320
+        width: 31
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4226d0f39e847a44bbe85ccbfe113e9f
+      internalID: 392088661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_306
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 320
+        width: 28
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59006d03a998f16489e901c9e66a58fa
+      internalID: 247815365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_307
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 320
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9ede81fde87af4e95b33ba7f3e8084
+      internalID: -1129879170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_308
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 320
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78da217827bcd7e49b1923fc09f31729
+      internalID: 508760748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_309
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 320
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fb481080b188843a0b50d9b73f8600
+      internalID: -1337920243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_310
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 320
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ad5e095cf6248e46bfabe07532cf357
+      internalID: 736276274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_311
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 320
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2b9876921b7b604f8b7b861314fb850
+      internalID: -1103385703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_312
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 320
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0afb1477d8143f449bd36f0da5dc423a
+      internalID: 150398570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_313
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 320
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 687fd62dd79ffd547b7d7b57e84de97c
+      internalID: 58070062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_314
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 320
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa0a562f6ad5b4c49bd1e92b6653c8da
+      internalID: 1744384446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_315
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 320
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ed0c5ec90c4245408ac662c2ce49433
+      internalID: 1302077415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_316
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 320
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a68d883fa7c5f246b893d35603334b7
+      internalID: 2139596601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_317
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 257
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 690e8adebcfabd046aeabfafd0a55c7f
+      internalID: 1381421702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_318
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 257
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4177f774fb0f940ade823ee05d773a
+      internalID: 490841955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_319
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 257
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e3babd7bb1ddb54888f891adc3aefd2
+      internalID: 1869057887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_320
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 257
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8434933e95c689f44832e724700df956
+      internalID: -133424030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_321
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 257
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efea9e555ce936847b7fb4155c06d39b
+      internalID: -1155319563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_322
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 257
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3f723eb7683f7842aa940912c3f1b7f
+      internalID: 1448056812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_323
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 257
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cde7820f70cadc488c44be64ba5ae27
+      internalID: -579669770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_324
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 279
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de738fa735bb2aa48a7a720a1a37cacb
+      internalID: 2001488851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_325
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 257
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4bc16a042533ee47beb77a42b1e6f24
+      internalID: -1729738677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_326
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 276
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e969121d7a8354643a0c83ad7e0be3d6
+      internalID: 1823632721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_327
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 257
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5320e249a6f7e646ac9eff60340e8c3
+      internalID: 254658894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_328
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 257
+        width: 30
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1bdbcaa4b427f43a685ebe4d76a3ef
+      internalID: 1502219159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_329
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 257
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959a0342066f2d245bb2b8826177fbee
+      internalID: 1030276626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_330
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 257
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c0a44b07a6b75b41bb1386b72b76747
+      internalID: -1962739138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_331
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 257
+        width: 36
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dd29330cf8d90f4ea0c83c0ad5e8a0f
+      internalID: 2066953655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_332
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 192
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebcc2a5bccc6a8449a2780d6739829e5
+      internalID: -1685853192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_333
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 192
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cebcfe9766ccc814689fb4478aff6a4e
+      internalID: -1668857108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_334
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 193
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c20bad11efab3474ca4726d661865c4d
+      internalID: -1775190808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_335
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 195
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4f038a2b4f15334fab3ed0a1957bdd5
+      internalID: -1107898749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_336
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 195
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 162001da4faa6e34691ecb7e9a3f7115
+      internalID: -2079293794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_337
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 192
+        width: 34
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058825dc27c9761469163a864e1281ee
+      internalID: 330415256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_338
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 129
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da2e3e0f536e074e898f1e59b033c5f
+      internalID: 573370532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_339
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 128
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c78fa2a5a703c0438153d53123bd354
+      internalID: 1091179044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_340
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 128
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 889a01a6291c00a469add3feedf3d449
+      internalID: 852034698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_341
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd7a4416021ab44b9b64eae7fa6648c
+      internalID: 2005936607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_342
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 128
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c659673c4ae7554a957cbfac2f41779
+      internalID: -939771146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_343
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 148
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11cde4e6a8e46854d9a3b7537b2ee10d
+      internalID: -1969839415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_344
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 128
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8878d6c4c7964b7468c1350f106b9cc6
+      internalID: 980988443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_345
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 63
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5320105838d0ce4b80383a4a7e185de
+      internalID: 1827992372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_346
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 63
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f7e5c03a70a9b4ab36ef9ab44c1b71
+      internalID: 623125651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_347
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 63
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b81e64a725b20f143890c5ed0dcc4d63
+      internalID: 1291732258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_348
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 63
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b38a8bf0eb3640a4194b8764e7d81690
+      internalID: -584194734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_349
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 63
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b0222e32fcf3c64cbb23d86bb983341
+      internalID: -1134295024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_350
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 63
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ec759f80de3163418bf6f4a96eb3333
+      internalID: -409079412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_351
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 743662d9e40563342a672cfa9a2b6263
+      internalID: -1821823234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_352
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaee72531b859264da1644ffed4b1d06
+      internalID: -1519062580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_353
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 20
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60cce6607dac1541a3bb64b76d78adb
+      internalID: 475760168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_354
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9565589a11c5a354ba1c193086174363
+      internalID: 429971467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_355
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30906bf4ff93c6a4d9b7555580c07c45
+      internalID: -1723369943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_356
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 0
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce86a4ff02049f345a6b1ef8aa01a790
+      internalID: -1101392673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_357
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 0
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61644f08a017e6342b714cfd7d3ce354
+      internalID: 493755113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_358
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 20
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0792ad0da9a32184999d7126d942f5d4
+      internalID: 1712293218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ScottSprite_359
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2706
+        width: 239
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e578911e123366843a86a0aae451f6dc
+      internalID: -1696293386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ScottSprite_293: 845902917
+      ScottSprite_319: 1869057887
+      ScottSprite_195: -1027941525
+      ScottSprite_262: -499544188
+      ScottSprite_61: -508712504
+      ScottSprite_26: 381300546
+      ScottSprite_330: -1962739138
+      ScottSprite_223: -2064603843
+      ScottSprite_47: 79896776
+      ScottSprite_112: 1165047273
+      ScottSprite_283: 2015741784
+      ScottSprite_64: 1731577122
+      ScottSprite_198: 1124983417
+      ScottSprite_87: -1398704557
+      ScottSprite_122: 1818933008
+      ScottSprite_31: -1519059866
+      ScottSprite_154: 201160824
+      ScottSprite_345: 1827992372
+      ScottSprite_295: 603678002
+      ScottSprite_43: -1826137128
+      ScottSprite_235: -178047005
+      ScottSprite_99: 310603811
+      ScottSprite_106: 841846033
+      ScottSprite_184: 517196255
+      ScottSprite_60: 1426544162
+      ScottSprite_344: 980988443
+      ScottSprite_146: 161946853
+      ScottSprite_149: -1916102319
+      ScottSprite_187: -1735220673
+      ScottSprite_243: -419272834
+      ScottSprite_2: 1428374982
+      ScottSprite_193: 323414993
+      ScottSprite_1: 1281717208
+      ScottSprite_44: 1564988063
+      ScottSprite_336: -2079293794
+      ScottSprite_40: -769658070
+      ScottSprite_263: -525372618
+      ScottSprite_221: 1403524954
+      ScottSprite_125: 179097544
+      ScottSprite_59: 494457091
+      ScottSprite_181: 892376842
+      ScottSprite_275: 1288470615
+      ScottSprite_70: -1083838836
+      ScottSprite_359: -1696293386
+      ScottSprite_276: -1344288483
+      ScottSprite_166: 1669001293
+      ScottSprite_155: -2126141807
+      ScottSprite_164: 1454432799
+      ScottSprite_270: -224995672
+      ScottSprite_301: -929260551
+      ScottSprite_142: -128342861
+      ScottSprite_207: 2135776950
+      ScottSprite_161: -1351589842
+      ScottSprite_215: -1229023824
+      ScottSprite_169: -1474448724
+      ScottSprite_120: -1918237801
+      ScottSprite_91: 414168274
+      ScottSprite_30: 490856606
+      ScottSprite_103: 960147934
+      ScottSprite_134: 444270030
+      ScottSprite_239: -1680909942
+      ScottSprite_110: -346573805
+      ScottSprite_185: -201503185
+      ScottSprite_109: 1719158939
+      ScottSprite_57: 386066747
+      ScottSprite_157: -1937648923
+      ScottSprite_248: 1365488531
+      ScottSprite_230: 665244844
+      ScottSprite_4: -240940675
+      ScottSprite_76: -1876209031
+      ScottSprite_42: -80288551
+      ScottSprite_285: -788011021
+      ScottSprite_247: 206531210
+      ScottSprite_354: 429971467
+      ScottSprite_89: -419507362
+      ScottSprite_129: -990710048
+      ScottSprite_117: -13228313
+      ScottSprite_168: 1252237948
+      ScottSprite_152: 638457429
+      ScottSprite_97: -1791500193
+      ScottSprite_23: 567739907
+      ScottSprite_150: 1570560983
+      ScottSprite_158: 1963040144
+      ScottSprite_52: 1801387835
+      ScottSprite_98: -613215408
+      ScottSprite_140: 682527306
+      ScottSprite_298: -1134606484
+      ScottSprite_347: 1291732258
+      ScottSprite_46: 443609306
+      ScottSprite_206: -48316714
+      ScottSprite_102: 1185192007
+      ScottSprite_203: 1134715499
+      ScottSprite_114: -2056548536
+      ScottSprite_265: -18674225
+      ScottSprite_5: 1392956309
+      ScottSprite_209: 1081080096
+      ScottSprite_38: 1376017914
+      ScottSprite_80: -1657237711
+      ScottSprite_83: -2047498098
+      ScottSprite_353: 475760168
+      ScottSprite_159: -984032713
+      ScottSprite_62: 236992827
+      ScottSprite_93: -926990293
+      ScottSprite_358: 1712293218
+      ScottSprite_156: -1601976757
+      ScottSprite_279: 2091139565
+      ScottSprite_343: -1969839415
+      ScottSprite_28: -1745377838
+      ScottSprite_213: 1918112684
+      ScottSprite_163: 1054940154
+      ScottSprite_144: 812383045
+      ScottSprite_41: 1839427894
+      ScottSprite_227: 1590624246
+      ScottSprite_290: 2016774923
+      ScottSprite_58: 429671586
+      ScottSprite_274: -301991653
+      ScottSprite_13: -894742806
+      ScottSprite_37: -464906410
+      ScottSprite_253: 556899436
+      ScottSprite_21: 398389935
+      ScottSprite_6: 826925928
+      ScottSprite_229: -1112059145
+      ScottSprite_53: -846495999
+      ScottSprite_204: 1586120790
+      ScottSprite_192: 493486687
+      ScottSprite_17: -1303248905
+      ScottSprite_352: -1519062580
+      ScottSprite_190: 1194832489
+      ScottSprite_355: -1723369943
+      ScottSprite_107: 151363735
+      ScottSprite_133: 633854102
+      ScottSprite_194: 1689110678
+      ScottSprite_228: -1998512776
+      ScottSprite_171: -251606150
+      ScottSprite_88: -972931829
+      ScottSprite_85: -1642226506
+      ScottSprite_32: 1138166079
+      ScottSprite_338: 573370532
+      ScottSprite_84: 1006292629
+      ScottSprite_309: -1337920243
+      ScottSprite_266: 2011629627
+      ScottSprite_339: 1091179044
+      ScottSprite_189: -977873976
+      ScottSprite_9: 1953169473
+      ScottSprite_269: 407101508
+      ScottSprite_94: -1242554522
+      ScottSprite_325: -1729738677
+      ScottSprite_113: 1033717642
+      ScottSprite_242: -434928230
+      ScottSprite_251: -1100164526
+      ScottSprite_331: 2066953655
+      ScottSprite_232: 928999080
+      ScottSprite_16: 693379845
+      ScottSprite_257: -799065851
+      ScottSprite_186: 2015797222
+      ScottSprite_261: -929707436
+      ScottSprite_143: 479872521
+      ScottSprite_320: -133424030
+      ScottSprite_346: 623125651
+      ScottSprite_340: 852034698
+      ScottSprite_63: -1460928869
+      ScottSprite_101: 70271614
+      ScottSprite_69: -1535590289
+      ScottSprite_74: 2118574303
+      ScottSprite_299: 1946660523
+      ScottSprite_141: -1413757932
+      ScottSprite_50: 1752366128
+      ScottSprite_90: -164802252
+      ScottSprite_105: 1111631350
+      ScottSprite_250: -986561916
+      ScottSprite_271: 1359238262
+      ScottSprite_357: 493755113
+      ScottSprite_202: 351000762
+      ScottSprite_33: 24787082
+      ScottSprite_67: 1762836904
+      ScottSprite_191: -62426574
+      ScottSprite_258: -1361862724
+      ScottSprite_310: 736276274
+      ScottSprite_51: -301675668
+      ScottSprite_334: -1775190808
+      ScottSprite_135: 143514497
+      ScottSprite_160: 1230958701
+      ScottSprite_48: 256003769
+      ScottSprite_10: 430147426
+      ScottSprite_34: 789761757
+      ScottSprite_148: -1688315345
+      ScottSprite_236: -461772471
+      ScottSprite_219: -753343399
+      ScottSprite_332: -1685853192
+      ScottSprite_173: -933753787
+      ScottSprite_49: 960137172
+      ScottSprite_292: 466665619
+      ScottSprite_178: -545273925
+      ScottSprite_73: -1474839952
+      ScottSprite_317: 1381421702
+      ScottSprite_323: -579669770
+      ScottSprite_222: 2046557431
+      ScottSprite_218: -1010879165
+      ScottSprite_327: 254658894
+      ScottSprite_11: -1261526796
+      ScottSprite_259: 695083572
+      ScottSprite_130: 1296135234
+      ScottSprite_132: -1735497799
+      ScottSprite_71: -787956246
+      ScottSprite_15: 330382423
+      ScottSprite_65: 1869027771
+      ScottSprite_305: 392088661
+      ScottSprite_313: 58070062
+      ScottSprite_241: 1469042488
+      ScottSprite_324: 2001488851
+      ScottSprite_335: -1107898749
+      ScottSprite_151: -1569092345
+      ScottSprite_172: -895542625
+      ScottSprite_328: 1502219159
+      ScottSprite_75: 1525207542
+      ScottSprite_121: 591868644
+      ScottSprite_326: 1823632721
+      ScottSprite_35: 1707551117
+      ScottSprite_118: 1647601481
+      ScottSprite_170: 1499002540
+      ScottSprite_176: -704371994
+      ScottSprite_179: -725416550
+      ScottSprite_108: 317573948
+      ScottSprite_244: -1017533917
+      ScottSprite_79: -1695783724
+      ScottSprite_277: -895410792
+      ScottSprite_281: 23555561
+      ScottSprite_351: -1821823234
+      ScottSprite_111: 987755975
+      ScottSprite_208: -1722323738
+      ScottSprite_233: 1903496642
+      ScottSprite_356: -1101392673
+      ScottSprite_54: 1756232703
+      ScottSprite_205: -443537068
+      ScottSprite_165: 287808109
+      ScottSprite_197: -16119298
+      ScottSprite_302: -694413831
+      ScottSprite_19: 1916034424
+      ScottSprite_212: 1718570599
+      ScottSprite_147: -1439418025
+      ScottSprite_153: -1249604758
+      ScottSprite_162: -2029727196
+      ScottSprite_128: 864534824
+      ScottSprite_199: 1940564091
+      ScottSprite_237: -1568987570
+      ScottSprite_25: 1994386546
+      ScottSprite_238: -491432283
+      ScottSprite_286: 995192148
+      ScottSprite_211: -309265093
+      ScottSprite_216: 281098737
+      ScottSprite_68: -2050686978
+      ScottSprite_45: 402092615
+      ScottSprite_22: -765741671
+      ScottSprite_20: 1084084453
+      ScottSprite_196: -41337181
+      ScottSprite_255: 1556684072
+      ScottSprite_306: 247815365
+      ScottSprite_280: 549440816
+      ScottSprite_217: 1494020381
+      ScottSprite_175: -1007853403
+      ScottSprite_200: -1585923280
+      ScottSprite_174: 1147542642
+      ScottSprite_268: -1099208854
+      ScottSprite_297: 1844743559
+      ScottSprite_92: -1698778143
+      ScottSprite_234: -2054071755
+      ScottSprite_300: -691692267
+      ScottSprite_303: 453289889
+      ScottSprite_321: -1155319563
+      ScottSprite_214: -1030625677
+      ScottSprite_315: 1302077415
+      ScottSprite_96: 906270654
+      ScottSprite_24: 1844035914
+      ScottSprite_337: 330415256
+      ScottSprite_77: 1308916506
+      ScottSprite_72: 228556693
+      ScottSprite_316: 2139596601
+      ScottSprite_304: 1212546926
+      ScottSprite_8: 1622787508
+      ScottSprite_167: 1639346920
+      ScottSprite_127: 1563822199
+      ScottSprite_318: 490841955
+      ScottSprite_278: 905231212
+      ScottSprite_131: -1749748646
+      ScottSprite_126: -916948094
+      ScottSprite_56: -1167336984
+      ScottSprite_349: -1134295024
+      ScottSprite_246: 541474352
+      ScottSprite_312: 150398570
+      ScottSprite_36: 1606249883
+      ScottSprite_145: -1471490433
+      ScottSprite_201: 1949593000
+      ScottSprite_95: 1713290335
+      ScottSprite_137: -468378875
+      ScottSprite_342: -939771146
+      ScottSprite_284: -1378422414
+      ScottSprite_272: -922217987
+      ScottSprite_252: -1291193900
+      ScottSprite_264: 539718277
+      ScottSprite_182: 1213075398
+      ScottSprite_240: -1899299600
+      ScottSprite_188: 308408152
+      ScottSprite_311: -1103385703
+      ScottSprite_322: 1448056812
+      ScottSprite_139: -1319623594
+      ScottSprite_273: 2002237465
+      ScottSprite_296: -2059208805
+      ScottSprite_314: 1744384446
+      ScottSprite_287: -737890315
+      ScottSprite_78: 1063344562
+      ScottSprite_12: 770005259
+      ScottSprite_183: -201476814
+      ScottSprite_104: 1545513715
+      ScottSprite_29: -1115034182
+      ScottSprite_225: 1621238488
+      ScottSprite_231: -1192506360
+      ScottSprite_39: 1051739127
+      ScottSprite_100: 975250139
+      ScottSprite_115: 528479635
+      ScottSprite_245: -28666898
+      ScottSprite_55: 1608272891
+      ScottSprite_3: 527629639
+      ScottSprite_267: -1618569252
+      ScottSprite_288: -746299559
+      ScottSprite_180: -2136979949
+      ScottSprite_307: -1129879170
+      ScottSprite_0: 42718960
+      ScottSprite_329: 1030276626
+      ScottSprite_86: 933414696
+      ScottSprite_7: 802217970
+      ScottSprite_138: -1719522877
+      ScottSprite_333: -1668857108
+      ScottSprite_294: 544410986
+      ScottSprite_210: 630156770
+      ScottSprite_224: 249890158
+      ScottSprite_289: -785274585
+      ScottSprite_82: 308844545
+      ScottSprite_308: 508760748
+      ScottSprite_249: 1267404233
+      ScottSprite_27: -163429210
+      ScottSprite_254: 1476155482
+      ScottSprite_18: -549589556
+      ScottSprite_350: -409079412
+      ScottSprite_256: -1723699307
+      ScottSprite_116: 1706009239
+      ScottSprite_119: 1694544697
+      ScottSprite_177: 1585706902
+      ScottSprite_260: -744824695
+      ScottSprite_291: -2023080289
+      ScottSprite_341: 2005936607
+      ScottSprite_226: -1177998067
+      ScottSprite_220: 441282154
+      ScottSprite_348: -584194734
+      ScottSprite_81: 403935439
+      ScottSprite_123: -133654993
+      ScottSprite_282: 1430793282
+      ScottSprite_136: -696447404
+      ScottSprite_14: 1164135462
+      ScottSprite_124: -1096521866
+      ScottSprite_66: 1221543303
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
