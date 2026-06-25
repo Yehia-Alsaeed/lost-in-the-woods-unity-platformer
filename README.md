@@ -1,8 +1,8 @@
 # Lost In The Woods
 
-Lost In The Woods is a Unity 2D action-adventure platformer set in a corrupted forest. The player controls Scott, navigates multi-stage platforming levels, survives traps and enemies, collects support items, follows Emma's guidance, and progresses toward a final confrontation with Grim.
+Lost In The Woods is a complete Unity 2D action-adventure platformer set in a corrupted forest. The player controls Scott through a compact story-driven adventure built around platforming, combat, traps, pickups, checkpoints, dialogue, and scene progression.
 
-The project is built as a complete Unity game prototype with scenes, prefabs, sprites, audio, UI, character controllers, enemy behavior, pickups, traps, checkpoints, and boss combat.
+Across the game, Scott follows Emma's guidance, survives wolves and corrupted enemies, collects crystals and medkits, and pushes through the forest toward a final confrontation with Grim. The project includes playable scenes, reusable prefabs, sprites, audio, UI screens, character controllers, enemy behavior, pickups, traps, checkpoints, and boss combat.
 
 ## Features
 
@@ -17,6 +17,10 @@ The project is built as a complete Unity game prototype with scenes, prefabs, sp
 - Camera follow and zoom helpers.
 - Pause, resume, restart, quit, and main-menu navigation.
 - Audio manager for music and one-shot sound effects.
+
+## Gameplay Documentation
+
+For a detailed breakdown of level flow, player mechanics, enemies, traps, pickups, UI, and scene progression, see [docs/gameplay.md](docs/gameplay.md).
 
 ## Controls
 
@@ -43,11 +47,18 @@ Assets/
   Scripts/            gameplay, UI, enemy, trap, and player logic
   Sprites/            characters, enemies, environment, UI, and item art
   TextMesh Pro/       TextMesh Pro runtime resources used by UI/dialogue
+docs/
+  gameplay.md         gameplay guide and system breakdown
+  assets/             architecture diagram and documentation assets
 Packages/
   manifest.json       Unity package dependencies
 ProjectSettings/
   ProjectVersion.txt  Unity editor version and project settings
 ```
+
+## Architecture
+
+<img src="docs/assets/architecture.svg" alt="Lost In The Woods Unity gameplay architecture diagram" width="900">
 
 ## Key Scripts
 
@@ -86,7 +97,3 @@ Assets/Scenes/SampleScene.unity
 Assets/Scenes/Level 3.unity
 Assets/Scenes/Level 4.unity
 ```
-
-## Repository Notes
-
-Unity-generated folders such as `Library/`, `Logs/`, `Temp/`, and `UserSettings/` are intentionally excluded. Unity recreates them when the project is opened locally.

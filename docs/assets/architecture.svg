@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Lost In The Woods Unity gameplay architecture</title>
+  <desc id="desc">Architecture diagram showing scene flow, player systems, UI, enemies, hazards, pickups, dialogue, camera, and audio systems.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155" />
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .title { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; }
+      .subtitle { fill: #475569; font-family: Arial, Helvetica, sans-serif; font-size: 15px; }
+      .section { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.4; rx: 14; }
+      .section-title { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; }
+      .box { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.2; rx: 10; }
+      .box-strong { fill: #ecfdf5; stroke: #15803d; stroke-width: 1.6; rx: 12; }
+      .box-blue { fill: #eff6ff; stroke: #2563eb; stroke-width: 1.3; rx: 10; }
+      .box-amber { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; rx: 10; }
+      .box-red { fill: #fef2f2; stroke: #dc2626; stroke-width: 1.3; rx: 10; }
+      .box-purple { fill: #f5f3ff; stroke: #7c3aed; stroke-width: 1.3; rx: 10; }
+      .label { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: 700; }
+      .text { fill: #334155; font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; }
+      .small { fill: #475569; font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; }
+      .line { stroke: #334155; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+      .soft-line { stroke: #64748b; stroke-width: 1.2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="820" />
+  <text class="title" x="60" y="58">Lost In The Woods - Gameplay Architecture</text>
+  <text class="subtitle" x="60" y="85">Unity 2D systems map for scene flow, player control, world interactions, UI, audio, and progression.</text>
+
+  <rect class="section" x="60" y="120" width="1080" height="118" />
+  <text class="section-title" x="84" y="153">Scene Flow</text>
+  <rect class="box-blue" x="84" y="172" width="170" height="42" />
+  <text class="label" x="122" y="198">Main Menu</text>
+  <rect class="box-blue" x="316" y="172" width="170" height="42" />
+  <text class="label" x="357" y="198">SampleScene</text>
+  <rect class="box-blue" x="548" y="172" width="170" height="42" />
+  <text class="label" x="602" y="198">Level 3</text>
+  <rect class="box-blue" x="780" y="172" width="170" height="42" />
+  <text class="label" x="834" y="198">Level 4</text>
+  <rect class="box-blue" x="1012" y="172" width="96" height="42" />
+  <text class="label" x="1037" y="198">Grim</text>
+  <line class="line" x1="254" y1="193" x2="308" y2="193" />
+  <line class="line" x1="486" y1="193" x2="540" y2="193" />
+  <line class="line" x1="718" y1="193" x2="772" y2="193" />
+  <line class="line" x1="950" y1="193" x2="1004" y2="193" />
+
+  <rect class="section" x="60" y="275" width="270" height="210" />
+  <text class="section-title" x="84" y="308">Input And Camera</text>
+  <rect class="box" x="84" y="330" width="222" height="52" />
+  <text class="label" x="106" y="352">Keyboard Input</text>
+  <text class="text" x="106" y="370">Move, jump, climb, shoot, pause</text>
+  <rect class="box" x="84" y="405" width="222" height="52" />
+  <text class="label" x="106" y="427">Camera Helpers</text>
+  <text class="text" x="106" y="445">Follow bounds and optional zoom</text>
+
+  <rect class="section" x="382" y="275" width="436" height="210" />
+  <text class="section-title" x="406" y="308">Player Core</text>
+  <rect class="box-strong" x="432" y="330" width="336" height="118" />
+  <text class="label" x="472" y="356">Scott Player Object</text>
+  <text class="text" x="472" y="380">PlayerController: movement, jump, climb, shooting</text>
+  <text class="text" x="472" y="402">PlayerStats: health, lives, immunity, respawn</text>
+  <text class="text" x="472" y="424">HealthBar: visible player health state</text>
+
+  <rect class="section" x="870" y="275" width="270" height="210" />
+  <text class="section-title" x="894" y="308">Game Systems</text>
+  <rect class="box" x="894" y="330" width="222" height="40" />
+  <text class="label" x="932" y="355">UIManager</text>
+  <rect class="box" x="894" y="382" width="222" height="40" />
+  <text class="label" x="923" y="407">levelmanager</text>
+  <rect class="box" x="894" y="434" width="222" height="40" />
+  <text class="label" x="914" y="459">SceneController</text>
+
+  <line class="line" x1="306" y1="356" x2="424" y2="370" />
+  <line class="soft-line" x1="306" y1="431" x2="424" y2="414" />
+  <line class="line" x1="768" y1="366" x2="886" y2="350" />
+  <line class="line" x1="768" y1="405" x2="886" y2="402" />
+  <line class="line" x1="768" y1="430" x2="886" y2="454" />
+
+  <rect class="section" x="60" y="530" width="1080" height="230" />
+  <text class="section-title" x="84" y="563">World Interaction Layer</text>
+
+  <rect class="box-red" x="84" y="590" width="220" height="112" />
+  <text class="label" x="108" y="616">Enemies And Boss</text>
+  <text class="text" x="108" y="640">WalkingEnemy patrols and contacts</text>
+  <text class="text" x="108" y="662">Villain detects, chases, attacks</text>
+  <text class="text" x="108" y="684">GrimBoss tracks and fires projectiles</text>
+
+  <rect class="box-amber" x="344" y="590" width="220" height="112" />
+  <text class="label" x="368" y="616">Traps And Hazards</text>
+  <text class="text" x="368" y="640">Firetrap warning and active damage</text>
+  <text class="text" x="368" y="662">ArrowTrap pooled projectiles</text>
+  <text class="text" x="368" y="684">Spikes, walls, invisible boundaries</text>
+
+  <rect class="box-purple" x="604" y="590" width="220" height="112" />
+  <text class="label" x="628" y="616">Pickups And Progress</text>
+  <text class="text" x="628" y="640">PowerUpCrystal boosts movement</text>
+  <text class="text" x="628" y="662">Medkit restores health</text>
+  <text class="text" x="628" y="684">CheckpointFlag records respawn point</text>
+
+  <rect class="box-blue" x="864" y="590" width="220" height="112" />
+  <text class="label" x="888" y="616">Dialogue And Audio</text>
+  <text class="text" x="888" y="640">Dialogue canvas with speaker portraits</text>
+  <text class="text" x="888" y="662">EmmaFollow companion positioning</text>
+  <text class="text" x="888" y="684">AudioManager music and one-shot SFX</text>
+
+  <path class="line" d="M 520 448 C 430 500, 290 520, 194 590" />
+  <path class="line" d="M 560 448 C 510 505, 462 520, 454 590" />
+  <path class="line" d="M 640 448 C 690 505, 712 520, 714 590" />
+  <path class="line" d="M 700 448 C 825 500, 930 520, 974 590" />
+  <path class="soft-line" d="M 1005 422 C 970 500, 795 545, 714 590" />
+  <path class="soft-line" d="M 1005 474 C 1010 514, 1030 552, 974 590" />
+
+  <text class="small" x="84" y="735">Primary data paths use Unity collisions, triggers, tags, serialized references, Inspector tuning, and SceneManager loading.</text>
+</svg>
